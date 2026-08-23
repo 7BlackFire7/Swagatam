@@ -1,0 +1,177 @@
+@import url('https://googleapis.com');
+
+:root {
+  --bg-dark: #0d0404;
+  --bg-card: #170507;
+  --bg-section: #20080b;
+  --bg-item: #24080c;
+  --bg-border: #2e1013;
+  --text-gold: #e0ab68;
+  --text-orange: #f5a623;
+  --text-light: #fcefe6;
+  --text-muted: #d1c7bd;
+  --text-sub: #9c9186;
+  --font-serif: 'Cormorant Garamond', serif;
+  --font-sans: 'Montserrat', sans-serif;
+  --header-height: 90px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (max-width: 760px) {
+  html {
+    scroll-padding-top: 0;
+  }
+}
+
+@media (min-width: 761px) {
+  html {
+    scroll-padding-top: var(--header-height);
+  }
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+@media (max-width: 760px) {
+  body {
+    position: static;
+  }
+}
+
+@media (min-width: 761px) {
+  body {
+    position: relative;
+  }
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* --- Оживление темного фона --- */
+.hero-section {
+  background-color: #0d0404;
+  background-image: 
+    radial-gradient(circle at 15% 20%, rgba(224, 171, 104, 0.06) 0%, transparent 40%),
+    radial-gradient(circle at 85% 80%, rgba(140, 60, 30, 0.04) 0%, transparent 50%);
+  position: relative;
+}
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+  background-image: 
+    radial-gradient(circle at 20% 30%, rgba(224, 171, 104, 0.12) 0%, transparent 12%),
+    radial-gradient(circle at 75% 15%, rgba(245, 166, 35, 0.08) 0%, transparent 18%),
+    radial-gradient(circle at 85% 65%, rgba(224, 171, 104, 0.1) 0%, transparent 15%),
+    radial-gradient(circle at 35% 80%, rgba(197, 141, 67, 0.07) 0%, transparent 20%),
+    radial-gradient(circle at 55% 40%, rgba(255, 220, 150, 0.05) 0%, transparent 10%);
+  animation: floatBubbles 12s ease-in-out infinite alternate;
+}
+
+@keyframes floatBubbles {
+  0% { transform: translateY(0px) scale(1); }
+  100% { transform: translateY(-15px) scale(1.02); }
+}
+
+/* --- Кнопка звонка --- */
+.header-call-btn, 
+a[href^="tel:"] {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  background: linear-gradient(135deg, #f5d79c 0%, #e0ab68 50%, #c58d43 100%);
+  color: #0d0404 !important;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 230, 180, 0.4);
+  box-shadow: 0 4px 20px rgba(224, 171, 104, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+a[href^="tel:"]::before {
+  content: '';
+  position: absolute;
+  top: 0; left: -100%;
+  width: 100%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  transition: 0.5s;
+}
+
+a[href^="tel:"]:hover::before {
+  left: 100%;
+}
+
+/* --- Премиальные анимации появления (Reveal) --- */
+.reveal {
+  opacity: 0;
+  transform: translate3d(0, 36px, 0) scale(0.98);
+  transition: opacity 800ms cubic-bezier(0.16, 1, 0.3, 1),
+              transform 800ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+@media (max-width: 600px) {
+  .reveal {
+    opacity: 0;
+    transform: translate3d(0, 20px, 0) scale(0.985);
+    transition: opacity 650ms cubic-bezier(0.22, 1, 0.36, 1),
+                transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .reveal.is-visible {
+    opacity: 1 !important;
+    transform: translate3d(0, 0, 0) scale(1) !important;
+  }
+}
+/* Гарантируем правильный отступ сверху для первой секции под фиксированный/sticky хедер */
+section:first-of-type, 
+.hero {
+  /* На ПК и планшетах хедер высокий + padding, поэтому отступ больше */
+  padding-top: 130px; 
+}
+
+/* На мобильных устройствах, где хедер стал компактным «плавающим островом» */
+@media (max-width: 760px) {
+  section:first-of-type, 
+  .hero {
+    padding-top: 90px !important; /* Отступ под плавающий остров вверху */
+  }
+}

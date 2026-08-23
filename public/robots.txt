@@ -1,0 +1,13 @@
+# Robots.txt for Swagatam Restaurant
+User-agent: *
+Allow: /
+
+# Disallow crawling of private pages (if any)
+Disallow: /admin
+Disallow: /private
+
+# Crawl delay to be respectful to server
+Crawl-delay: 1
+
+# Sitemap
+Sitemap: https://swagatamnitra.netlify.app/sitemap.xml

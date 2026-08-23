@@ -1,0 +1,27 @@
+[  
+  {
+    "id": "swagatam-specialne-masove-menu",
+    "category": "kuracie-maso",
+    "name": " špeciálne mäsové menu",
+    "subName": "Swagatam Special NonVeg",
+    "price": "25.00 €",
+    "weight": "400 g",
+    "descriptionSk": "Obsah: 1 predjedlo • 2 hlavné jedlá • indický chlieb • ryža",
+    "descriptionEn": "Includes: 1 starter • 2 main dishes • Indian bread • rice",
+    "allergens": [],
+    "image": "Combo.webp"
+  },
+
+  {
+    "id": "swagatam-specialne-zeleninove-menu",
+    "category": "zeleninove-jedla",
+    "name": " špeciálne zeleninové menu",
+    "subName": "Swagatam Special Veg",
+    "price": "20.00 €",
+    "weight": "400 g",
+    "descriptionSk": "Obsah: 1 predjedlo • 2 hlavné jedlá • indický chlieb • ryža",
+    "descriptionEn": "Includes: 1 starter • 2 main dishes • Indian bread • rice",
+    "allergens": [12],
+    "image": "Vegan.webp"
+  }  
+]
