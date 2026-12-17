@@ -37,7 +37,7 @@
           </div>
           <ul class="nav-links">
             <li><a href="#domov">Domov</a></li>
-            <li><a href="#obedove-menu">Špeciálne combo menu</a></li>
+            <li><a href="#obedove-menu">Špeciálne kombo menu</a></li>
             <li><a href="#jedalny-listok">Jedálny lístok</a></li>
             <li><a href="#o-nas">O nás</a></li>
             <li><a href="#instagram-section">Instagram</a></li>

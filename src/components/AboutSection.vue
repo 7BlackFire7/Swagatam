@@ -20,8 +20,8 @@
           <div class="divider"></div>
 
           <p class="description">
-            Swagatam je indická reštaurácia v Nitre, kde koreniny mrvíme každé ráno, chlieb pečieme v pravej hlinenej peci tandoor a omáčky dusíme hodiny, aby dostali svoju hĺbku. Za kuchyňou stojí majiteľ a šéfkuchár 
-            <strong class="highlight">Kuldeep Singh Negi</strong> (KAVYA s.r.o.), ktorý hostí vítá osobne.
+            Swagatam je indická reštaurácia v Nitre, kde koreniny drvíme každé ráno, chlieb pečieme v pravej hlinenej peci tandoor a omáčky dusíme hodiny, aby dostali svoju hĺbku. Za kuchyňou stojí majiteľ a šéfkuchár 
+            <strong class="highlight">Kuldeep Singh Negi</strong> (KAVYA s.r.o.), ktorý hostí víta osobne.
           </p>
 
           <p class="description secondary">

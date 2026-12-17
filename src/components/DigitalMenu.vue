@@ -179,11 +179,11 @@ const categoryLabels = {
   'ryby-a-krevety': { sk: 'Ryby a krevety', en: 'Fish & Prawns' },
   'zeleninove-jedla': { sk: 'Zeleninové jedlá', en: 'Vegetarian Dishes' },
   pivo: { sk: 'Pivo', en: 'Beer' },
-  vino: { sk: 'Vino', en: 'Wine' },
+  vino: { sk: 'Víno', en: 'Wine' },
   polievky: { sk: 'Polievky', en: 'Soups' },
   'kuracie-maso': { sk: 'Kuracie mäso', en: 'Chicken' },
   predjedla: { sk: 'Predjedlá', en: 'Starters' },
-  'baranie-maso': { sk: 'Baranie mäso', en: 'Lamb' },
+  'baranie-maso': { sk: 'Baranie mäso', en: 'Mutton' },
   'nealkoholicke-napoje': { sk: 'Nealkoholické nápoje', en: 'Soft Drinks' },
   'teple-napoje': { sk: 'Teplé nápoje', en: 'Hot Drinks' }
 }

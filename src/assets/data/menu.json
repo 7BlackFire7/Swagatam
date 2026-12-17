@@ -17,7 +17,7 @@
     "subName": "Yogurt chutney with cucumber, salt and pepper",
     "price": "1.50 €",
     "weight": "100 g",
-    "description": "Jogurtové čatni s uhorkou, soľou a korenia / Yogurt chutney with cucumber, salt and pepper",
+    "description": "Jogurtové čatni s uhorkou, soľou a korením / Yogurt chutney with cucumber, salt and pepper",
     "allergens": [7],
     "image": null
   },
@@ -138,7 +138,7 @@
     "subName": "Garlic Naan",
     "price": "3.00 €",
     "weight": "120 g",
-    "description": "Kysnutá placka z hladkej pšeničnej múky a cesnakom / Yeast whole wheat bread with garlic.",
+    "description": "Kysnutá placka z hladkej pšeničnej múky s cesnakom / Yeast whole wheat bread with garlic.",
     "allergens": [1, 7],
     "image": "naan.webp"
   },
@@ -314,7 +314,7 @@
     "subName": "Fish Curry",
     "price": "7.50 €",
     "weight": "200 g",
-    "description": "Ryba (pangasius) v cibulovej omáčke / Fish (pangasius) in onion gravy",
+    "description": "Ryba (pangasius) v cibuľovej omáčke / Fish (pangasius) in onion gravy",
     "allergens": [4,8],
     "image": null
   },
@@ -325,7 +325,7 @@
     "subName": "Fish Masala",
     "price": "8.00 €",
     "weight": "200 g",
-    "description": "Ryba (pangasius) v cibuľovo-parajdajkovej omáčke / Fish (pangasius) in onion - tomato gravy",
+    "description": "Ryba (pangasius) v cibuľovo-paradajkovej omáčke / Fish (pangasius) in onion - tomato gravy",
     "allergens": [4,8],
     "image": null
   },
@@ -413,7 +413,7 @@
     "subName": "Mushroom Mutter",
     "price": "6.00 €",
     "weight": "220 g",
-    "description": "Hutby so zeleným hráškom v cibuľovej a paradajkovej omáčke / Mushrooms with green peas in onion and tomato gravy (Vegan)",
+    "description": "Huby so zeleným hráškom v cibuľovej a paradajkovej omáčke (Vegánske) / Mushrooms with green peas in onion and tomato gravy (Vegan)",
     "allergens": [],
     "image": null
   },
@@ -435,7 +435,7 @@
     "subName": "Bhindi Masala",
     "price": "7.50 €",
     "weight": "220 g",
-    "description": "Indické jedlo s garam masalou, paradajkami a čili (Vegánske) / Lady finger with garam masala, tomato and chilli (Vegan)",
+    "description": "Ibištek jedlý s garam masalou, paradajkami a čili (Vegánske) / Lady finger with garam masala, tomato and chilli (Vegan)",
     "allergens": [],
     "image": null
   },
@@ -634,7 +634,7 @@
     "subName": "Rasam Vegetable Soup (Spicy)",
     "price": "2.50 €",
     "weight": "200 ml",
-    "description": "Polievka zo zeleniny s korením - pikantná / Vegetable soup with spices - spicy",
+    "description": "Polievka zo zeleniny a korenín - pikantná / Vegetable soup with spices - spicy",
     "allergens": [9],
     "image": null
   },
@@ -674,7 +674,7 @@
   {
     "id": "krevetova-polievka",
     "category": "polievky",
-    "name": "Krevetová polievka (pikantné)",
+    "name": "Krevetová polievka (pikantná)",
     "subName": "Prawn Soup (Spicy)",
     "price": "4.50 €",
     "weight": "200 ml",
@@ -821,7 +821,7 @@
     "subName": "Veg Pakora",
     "price": "5.50 €",
     "weight": "120 g",
-    "description": "Smažené tenké plátky zemiakov, papriky a cibule v grahamovej múke, servírované s mätovým čatni / Slices of potatoes, cauliflower and onion in a gram flour, deep fried served with mint chutney.",
+    "description": "Smažené tenké plátky zemiakov, papriky a cibule v grahamovej múke, servírované s mätovým čatni / Slices of potatoes, capsicum and onion in a gram flour, deep fried served with mint chutney.",
     "allergens": [1],
     "image": "veg_pokora.webp"
   },
@@ -892,9 +892,9 @@
     "image": null
   },
   {
-    "id": "pakoraz-ryby",
+    "id": "pakora-z-ryby",
     "category": "predjedla",
-    "name": "Pakoraz ryby",
+    "name": "Pakora z ryby",
     "subName": "Fish Pakora",
     "price": "7.00 €",
     "weight": "120 g",
@@ -920,7 +920,7 @@
     "subName": "Tandoori Chicken Tikka",
     "price": "7.50 €",
     "weight": "220 g",
-    "description": "Kuracia tikka sa zappečie v indickom tandoore s korením a maslom, podáva sa s čatni / Chicken tikka is baked in Indian tandoor with spices and butter served with chutney.",
+    "description": "Kuracia tikka sa zapečie v indickom tandoore s korením a maslom, podáva sa s čatni / Chicken tikka is baked in Indian tandoor with spices and butter served with chutney.",
     "allergens": [7],
     "image": null
   },
@@ -1019,7 +1019,7 @@
     "subName": "Mutton Vindaloo (Spicy)",
     "price": "13.00 €",
     "weight": "220 g",
-    "description": "Baranie mäso a zemiaky v pikantnej cibuľovej omáčke / Mutton and potatoes spicy onion gravy",
+    "description": "Baranie mäso a zemiaky v pikantnej cibuľovej omáčke / Mutton and potatoes in spicy onion gravy",
     "allergens": [8, 11],
     "image": null
   },
@@ -1048,7 +1048,7 @@
   {
     "id": "barani-kadai",
     "category": "baranie-maso",
-    "name": "Baraní Kadai",
+    "name": "Baranie Kadai",
     "subName": "Kadai Mutton",
     "price": "12.00 €",
     "weight": "220 g",

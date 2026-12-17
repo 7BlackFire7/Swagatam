@@ -16,12 +16,12 @@
       <div class="divider"></div>
 
       <p class="description">
-        Indická reštaurácia v Nitre s tradičnými receptúrami, čerstvými koreninami, tandoori, tikka masala, curry a domáckou indickou atmosférou.
+        Indická reštaurácia v Nitre s tradičnými receptúrami, čerstvými koreninami, tandoori, tikka masala, curry a domácou indickou atmosférou.
       </p>
 
       <div class="cta-buttons">
         <a href="#jedalny-listok" class="btn-primary">PREZRIEŤ JEDÁLNY LÍSTOK</a>
-        <a href="#obedove-menu" class="btn-outline">OBEDOVÉ MENU</a>
+        <a href="#obedove-menu" class="btn-outline">ŠPECIÁLNE KOMBO MENU</a>
       </div>
     </main>
   </div>
